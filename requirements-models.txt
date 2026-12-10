@@ -1,0 +1,13 @@
+# Dependencies of OUR code (models/, eda/), on top of the starter package's requirements.txt
+# (which stays unchanged). Exact versions used to build the submitted forecast (Python 3.10.12, Linux).
+# Install: python -m pip install -r requirements.txt -r requirements-models.txt
+lightgbm==4.7.0      # MIT        - all model versions
+pandas==2.3.3        # BSD-3
+numpy==2.2.6         # BSD-3
+pyarrow==25.0.1      # Apache-2.0 - parquet inputs / caches
+matplotlib==3.10.9   # matplotlib licence (PSF-based) - figures
+scipy==1.15.3        # BSD-3      - EDA statistics only
+scikit-learn==1.7.2  # BSD-3      - EDA only (roc_auc_score in eda/01, eda/05)
+tabulate==0.10.0     # MIT        - markdown tables (compare.py, quality reports)
+requests==2.34.2     # Apache-2.0 - Fingrid API download (models/V9/fetch_fingrid.py) only
+tzdata==2026.6       # Apache-2.0 - time zone database

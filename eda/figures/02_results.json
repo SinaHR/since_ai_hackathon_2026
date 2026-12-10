@@ -1,0 +1,60 @@
+{
+ "val_MAE_p50": {
+  "persistence (baseline)": 66.2,
+  "spot": 46.61,
+  "spot + last premium": 61.91,
+  "spot + a_h*last premium + b_h": 44.6,
+  "spot + clim(dir,hour,step)": 44.14
+ },
+ "shrinkage_a_h": {
+  "1": 0.6,
+  "2": 0.55,
+  "4": 0.4,
+  "8": 0.25,
+  "12": 0.2,
+  "20": 0.1,
+  "30": 0.1,
+  "40": 0.05
+ },
+ "persistence_error_share": {
+  "target is spike (high or low)": 0.5,
+  "share of rows that are spikes": 0.251,
+  "top 1% largest errors": 0.228,
+  "direction switched vs last known": 0.639,
+  "share of rows switched": 0.37
+ },
+ "persistence_MAE_by_target_dir": {
+  "-1.0": 46.2,
+  "0.0": 78.0,
+  "1.0": 105.4
+ },
+ "val_quantiles": {
+  "baseline_pinball_mean": 24.2,
+  "baseline_coverage": 0.681,
+  "spot+premium, residual q by (step,dir) pinball_mean": 15.1,
+  "coverage": 0.67
+ },
+ "val_brier_direction": {
+  "constant (baseline)": 0.4508,
+  "Markov P(dir_h | last dir, step)": 0.4363,
+  "Markov + hour (shrunk)": 0.442
+ },
+ "val_brier_spike": {
+  "high": {
+   "constant": 0.1084,
+   "P(step, recent spike, last dir)": 0.1022
+  },
+  "low": {
+   "constant": 0.1182,
+   "P(step, recent spike, last dir)": 0.1108
+  }
+ },
+ "val_brier_spike_mean": {
+  "constant": 0.1133,
+  "P(step, recent spike, last dir)": 0.1065
+ },
+ "figures": [
+  "eda/figures/02_baseline_error_by_step_hour.png",
+  "eda/figures/02_premium_decay.png"
+ ]
+}

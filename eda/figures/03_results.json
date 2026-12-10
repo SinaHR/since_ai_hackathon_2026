@@ -1,0 +1,318 @@
+{
+ "shift_KS": {
+  "F_cons_fc": {
+   "train_mean": 8434.324,
+   "val(_mean": 8546.544,
+   "KS_val(": 0.119,
+   "test_mean": 9629.293,
+   "KS_test": 0.721
+  },
+  "F_wind": {
+   "train_mean": 1942.888,
+   "val(_mean": 2589.434,
+   "KS_val(": 0.229,
+   "test_mean": 3934.445,
+   "KS_test": 0.449
+  },
+  "F_solar": {
+   "train_mean": 378.895,
+   "val(_mean": 180.35,
+   "KS_val(": 0.24,
+   "test_mean": 77.463,
+   "KS_test": 0.407
+  },
+  "M_se3": {
+   "train_mean": -365.968,
+   "val(_mean": -447.144,
+   "KS_val(": 0.138,
+   "test_mean": -790.097,
+   "KS_test": 0.331
+  },
+  "M_ee": {
+   "train_mean": 692.317,
+   "val(_mean": 717.609,
+   "KS_val(": 0.038,
+   "test_mean": 898.21,
+   "KS_test": 0.242
+  },
+  "M_cons_err": {
+   "train_mean": 10.774,
+   "val(_mean": -0.408,
+   "KS_val(": 0.092,
+   "test_mean": 77.953,
+   "KS_test": 0.224
+  },
+  "F_resload": {
+   "train_mean": 6112.54,
+   "val(_mean": 5776.76,
+   "KS_val(": 0.156,
+   "test_mean": 5617.384,
+   "KS_test": 0.175
+  },
+  "N_ee_prem": {
+   "train_mean": 38.427,
+   "val(_mean": 28.915,
+   "KS_val(": 0.138,
+   "test_mean": 73.13,
+   "KS_test": 0.157
+  },
+  "L_up_share96": {
+   "train_mean": 0.353,
+   "val(_mean": 0.336,
+   "KS_val(": 0.108,
+   "test_mean": 0.29,
+   "KS_test": 0.141
+  },
+  "L_mfrr_net8": {
+   "train_mean": -507.946,
+   "val(_mean": -722.128,
+   "KS_val(": 0.056,
+   "test_mean": -947.884,
+   "KS_test": 0.095
+  },
+  "L_spk_hi_n96": {
+   "train_mean": 7.674,
+   "val(_mean": 11.516,
+   "KS_val(": 0.149,
+   "test_mean": 7.113,
+   "KS_test": 0.083
+  },
+  "M_netexport": {
+   "train_mean": -300.362,
+   "val(_mean": -740.155,
+   "KS_val(": 0.206,
+   "test_mean": -448.619,
+   "KS_test": 0.08
+  },
+  "L_prem": {
+   "train_mean": -1.948,
+   "val(_mean": 0.351,
+   "KS_val(": 0.133,
+   "test_mean": -3.375,
+   "KS_test": 0.076
+  },
+  "F_cap_fi_ee": {
+   "train_mean": 983.613,
+   "val(_mean": 1016.0,
+   "KS_val(": 0.073,
+   "test_mean": 1016.0,
+   "KS_test": 0.073
+  },
+  "L_spk_lo_n96": {
+   "train_mean": 5.492,
+   "val(_mean": 12.019,
+   "KS_val(": 0.311,
+   "test_mean": 6.721,
+   "KS_test": 0.071
+  },
+  "F_spot": {
+   "train_mean": 33.822,
+   "val(_mean": 57.883,
+   "KS_val(": 0.22,
+   "test_mean": 38.574,
+   "KS_test": 0.066
+  },
+  "M_se1": {
+   "train_mean": -578.665,
+   "val(_mean": -961.044,
+   "KS_val(": 0.188,
+   "test_mean": -505.302,
+   "KS_test": 0.047
+  },
+  "N_se1_prem": {
+   "train_mean": -7.848,
+   "val(_mean": -26.486,
+   "KS_val(": 0.212,
+   "test_mean": -9.82,
+   "KS_test": 0.047
+  }
+ },
+ "monthly_regimes": {
+  "2026-06": {
+   "P_up": 0.383,
+   "P_down": 0.616,
+   "spike_hi": 0.12,
+   "spike_lo": 0.074,
+   "med_abs_prem": 23.325,
+   "spot_mean": 45.315,
+   "wind_fc_mean": 2040.432,
+   "cons_fc_mean": 8332.558,
+   "solar_mean": 423.439
+  },
+  "2026-07": {
+   "P_up": 0.306,
+   "P_down": 0.693,
+   "spike_hi": 0.027,
+   "spike_lo": 0.005,
+   "med_abs_prem": 14.965,
+   "spot_mean": 15.395,
+   "wind_fc_mean": 1656.545,
+   "cons_fc_mean": 8338.857,
+   "solar_mean": 406.386
+  },
+  "2026-08": {
+   "P_up": 0.388,
+   "P_down": 0.611,
+   "spike_hi": 0.105,
+   "spike_lo": 0.066,
+   "med_abs_prem": 17.64,
+   "spot_mean": 41.258,
+   "wind_fc_mean": 2177.7,
+   "cons_fc_mean": 8619.49,
+   "solar_mean": 325.659
+  },
+  "2026-09": {
+   "P_up": 0.333,
+   "P_down": 0.664,
+   "spike_hi": 0.101,
+   "spike_lo": 0.149,
+   "med_abs_prem": 26.37,
+   "spot_mean": 56.998,
+   "wind_fc_mean": 2362.4,
+   "cons_fc_mean": 8533.829,
+   "solar_mean": 209.824
+  },
+  "2026-10": {
+   "P_up": 0.25,
+   "P_down": 0.747,
+   "spike_hi": 0.15,
+   "spike_lo": 0.063,
+   "med_abs_prem": 25.695,
+   "spot_mean": 33.933,
+   "wind_fc_mean": 2721.116,
+   "cons_fc_mean": 8628.958,
+   "solar_mean": 124.877
+  },
+  "test(Oct5+) inputs only": {
+   "P_up": NaN,
+   "P_down": NaN,
+   "spike_hi": NaN,
+   "spike_lo": NaN,
+   "med_abs_prem": NaN,
+   "spot_mean": 39.12,
+   "wind_fc_mean": 3897.31,
+   "cons_fc_mean": 9629.204,
+   "solar_mean": 76.551
+  }
+ },
+ "xcorr_spearman_FI_vs_neighbour(lag>0 = neighbour earlier)": {
+  "SE1": {
+   "lag0": 0.719,
+   "best_lag": 0,
+   "best": 0.719,
+   "lag+8(2h)": 0.322,
+   "lag+12(3h)": 0.249
+  },
+  "SE3": {
+   "lag0": 0.511,
+   "best_lag": 0,
+   "best": 0.511,
+   "lag+8(2h)": 0.234,
+   "lag+12(3h)": 0.191
+  },
+  "EE": {
+   "lag0": 0.177,
+   "best_lag": 0,
+   "best": 0.177,
+   "lag+8(2h)": 0.144,
+   "lag+12(3h)": 0.108
+  }
+ },
+ "sign_agreement_same_quarter": {
+  "SE1": 0.876,
+  "SE3": 0.771,
+  "EE": 0.519
+ },
+ "spearman_with_target_premium_at_origin": {
+  "1": {
+   "L_prem": 0.479,
+   "L_prem_m4": 0.476,
+   "N_se1_prem": 0.283,
+   "N_se3_prem": 0.219,
+   "N_ee_prem": 0.136,
+   "N_ee_m4": 0.144
+  },
+  "4": {
+   "L_prem": 0.395,
+   "L_prem_m4": 0.405,
+   "N_se1_prem": 0.243,
+   "N_se3_prem": 0.187,
+   "N_ee_prem": 0.101,
+   "N_ee_m4": 0.109
+  },
+  "8": {
+   "L_prem": 0.309,
+   "L_prem_m4": 0.32,
+   "N_se1_prem": 0.215,
+   "N_se3_prem": 0.154,
+   "N_ee_prem": 0.072,
+   "N_ee_m4": 0.075
+  },
+  "20": {
+   "L_prem": 0.221,
+   "L_prem_m4": 0.237,
+   "N_se1_prem": 0.169,
+   "N_se3_prem": 0.084,
+   "N_ee_prem": 0.032,
+   "N_ee_m4": 0.038
+  },
+  "40": {
+   "L_prem": 0.114,
+   "L_prem_m4": 0.113,
+   "N_se1_prem": 0.093,
+   "N_se3_prem": 0.036,
+   "N_ee_prem": -0.008,
+   "N_ee_m4": -0.001
+  }
+ },
+ "partial_corr_neighbour_given_FI_last_premium": {
+  "1": {
+   "N_se1_prem": 0.078,
+   "N_se3_prem": 0.065,
+   "N_ee_prem": 0.059
+  },
+  "8": {
+   "N_se1_prem": 0.081,
+   "N_se3_prem": 0.051,
+   "N_ee_prem": 0.02
+  },
+  "20": {
+   "N_se1_prem": 0.07,
+   "N_se3_prem": 0.009,
+   "N_ee_prem": -0.006
+  }
+ },
+ "pricing_rule": {
+  "up: imb == mFRR up price (no aFRR up)": 1.0,
+  "up: imb == mFRR up price (aFRR up active)": 0.037,
+  "down: imb == mFRR down price (no aFRR down)": 1.0,
+  "down: imb == mFRR down price (aFRR down active)": 0.059,
+  "up & aFRR up: imb within [min,max](mFRR,aFRR)": 1.0,
+  "share of up quarters with aFRR up active": 0.699,
+  "share of down quarters with aFRR down active": 0.724,
+  "up: imb < spot share": 0.098,
+  "down: imb > spot share": 0.031,
+  "MAE(imb, mFRR price of dominating dir)": 5.42,
+  "down & spot>5: median imb/spot": 0.114,
+  "down & spot>5: IQR imb/spot": [
+   -0.119,
+   0.456
+  ],
+  "down: spearman(prem, spot)": -0.718,
+  "up: spearman(prem, spot)": 0.034,
+  "note": "data starts 2026-06-01 local, so there is no pre-change sample: before/after cannot be compared",
+  "monthly_up_eq_mfrr": {
+   "6": 0.338,
+   "7": 0.267,
+   "8": 0.324,
+   "9": 0.364,
+   "10": 0.421
+  }
+ },
+ "figures": [
+  "eda/figures/03_distribution_shift.png",
+  "eda/figures/03_monthly_regimes.png",
+  "eda/figures/03_neighbours_leadlag.png",
+  "eda/figures/03_pricing_rule.png"
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "A_episodes": {
+  "n_onsets_quiet": 144,
+  "per_day": 1.15,
+  "duration_q_quantiles(10,50,90)": [
+   1.0,
+   2.0,
+   10.700000000000017
+  ],
+  "share_lasting_1q": 0.396,
+  "share_lasting_ge_8q(2h)": 0.174,
+  "big_onsets(peak4>200)": 7,
+  "P_spike_after_onset_k(1,2,4,8,16,40)": {
+   "1": 0.465,
+   "2": 0.424,
+   "4": 0.333,
+   "8": 0.236,
+   "16": 0.181,
+   "40": 0.174
+  },
+  "P_spike_after_big_onset_k": {
+   "1": 0.857,
+   "2": 0.857,
+   "4": 0.571,
+   "8": 0.0,
+   "16": 0.143,
+   "40": 0.286
+  },
+  "median_premium_k(0,1,2,4,8,16)": {
+   "0": 61.6,
+   "1": 46.0,
+   "2": 45.6,
+   "4": 29.1,
+   "8": 5.5,
+   "16": -5.1
+  },
+  "unconditional_P_spike_high": 0.09,
+  "half_life_q_excess_P": 1,
+  "decay_by_hour_onset_local": {
+   "00-06": 0.357,
+   "06-12": 0.359,
+   "12-18": 0.207,
+   "18-24": 0.375
+  }
+ },
+ "B_outage_proxy": {
+  "definition": "1-h drop of measured production minus DA wind+solar change < -500 MW, 6 h dedup",
+  "n_events": 96,
+  "events_per_week": 5.38,
+  "P_spike_onset_within(-1h,+2h)|event": 0.167,
+  "P_same|random_time": 0.158,
+  "P_spike_high_next_10h|event": 0.08,
+  "P_spike_high_unconditional": 0.09,
+  "share_onsets_near_proxy": 0.111,
+  "median_dur_q_with_proxy": 2.0,
+  "median_dur_q_without_proxy": 2.0,
+  "P_spike_k8_with_proxy": 0.312,
+  "P_spike_k8_without_proxy": 0.227,
+  "median_lag_min_production": 75.0,
+  "median_lag_min_imbalance": 97.5
+ },
+ "C_V7_loss_share_by_phase": {
+  "fade (onset known)": {
+   "row_share": 0.153,
+   "L_mae": 0.162,
+   "L_pin": 0.154,
+   "L_spk": 0.189,
+   "L_dir": 0.143
+  },
+  "other": {
+   "row_share": 0.745,
+   "L_mae": 0.602,
+   "L_pin": 0.589,
+   "L_spk": 0.55,
+   "L_dir": 0.709
+  },
+  "surprise (onset unknown, first 2 h)": {
+   "row_share": 0.102,
+   "L_mae": 0.236,
+   "L_pin": 0.257,
+   "L_spk": 0.261,
+   "L_dir": 0.149
+  }
+ },
+ "D_oracle_duration_ceiling": {
+  "fade_rows_brier_high_V7": 0.1054,
+  "fade_rows_brier_high_oracle": 0.0953,
+  "overall_val_brier_high_V7": 0.1006,
+  "overall_val_brier_high_with_oracle": 0.0991
+ },
+ "D_fade_calibration": {
+  "rows": 4087,
+  "by_k_bins": {
+   "k5-8": {
+    "forecast": 0.192,
+    "realised": 0.24
+   },
+   "k9-16": {
+    "forecast": 0.151,
+    "realised": 0.228
+   },
+   "k17-24": {
+    "forecast": 0.125,
+    "realised": 0.183
+   },
+   "k25-40": {
+    "forecast": 0.119,
+    "realised": 0.104
+   }
+  },
+  "brier_spike_high_fade": 0.1054,
+  "brier_spike_high_fade_if_perfectly_calibrated_by_k": 0.1156,
+  "realised_spike_rate_long_vs_short_episodes_k9-24": {
+   "episode>=8q": 0.358,
+   "episode<8q": 0.154,
+   "V7_forecast_episode>=8q": 0.148,
+   "V7_forecast_episode<8q": 0.131
+  }
+ }
+}

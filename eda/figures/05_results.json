@@ -1,0 +1,465 @@
+{
+ "rows": 26700,
+ "check_MAE_V6": 42.963,
+ "A_error_anatomy": {
+  "MAE V6 / baseline": [
+   42.96,
+   66.2
+  ],
+  "MAE | realised up / down": [
+   86.2,
+   21.0
+  ],
+  "share of V6 abs error from realised-up rows (share of rows)": [
+   0.675,
+   0.336
+  ],
+  "share of V6 abs error from spike rows (share of rows)": [
+   0.666,
+   0.251
+  ],
+  "share of V6 abs error from top-1% rows": 0.203,
+  "direction call correct (p_up>0.5 rule)": 0.685,
+  "MAE | call correct / wrong": [
+   25.4,
+   81.1
+  ],
+  "MAE | realised up & p_up<0.3 (surprise up)": 72.1,
+  "share of rows realised up with p_up<0.3": 0.112,
+  "share of V6 error from 'surprise up' rows": 0.187,
+  "days V6 worse than baseline": "2 of 28",
+  "share of V6 error on the worst 10% days": 0.253,
+  "spearman(daily MAE, daily spike share)": 0.913,
+  "spearman(daily skill, daily spike share)": -0.372,
+  "MAE by step bucket V6 / baseline": {
+   "(0, 4]": [
+    41.0,
+    51.7
+   ],
+   "(4, 8]": [
+    41.7,
+    57.1
+   ],
+   "(8, 16]": [
+    42.5,
+    63.5
+   ],
+   "(16, 24]": [
+    42.9,
+    67.5
+   ],
+   "(24, 40]": [
+    44.0,
+    72.9
+   ]
+  }
+ },
+ "B_probability_quality": {
+  "P(up)": {
+   "brier": 0.2064,
+   "reliability": 0.0045,
+   "resolution": 0.0212,
+   "uncertainty": 0.2232,
+   "AUC": 0.684,
+   "mean p vs observed": [
+    0.326,
+    0.336
+   ]
+  },
+  "P(spike high)": {
+   "brier": 0.1029,
+   "reliability": 0.0027,
+   "resolution": 0.0054,
+   "uncertainty": 0.1066,
+   "AUC": 0.694,
+   "mean p vs observed": [
+    0.081,
+    0.121
+   ]
+  },
+  "P(spike low)": {
+   "brier": 0.0877,
+   "reliability": 0.0064,
+   "resolution": 0.0309,
+   "uncertainty": 0.1128,
+   "AUC": 0.89,
+   "mean p vs observed": [
+    0.132,
+    0.13
+   ]
+  },
+  "AUC P(up) by step bucket": {
+   "(0, 4]": 0.713,
+   "(4, 8]": 0.692,
+   "(8, 16]": 0.691,
+   "(16, 24]": 0.689,
+   "(24, 40]": 0.669
+  },
+  "std of P(up) by step bucket (sharpness)": {
+   "(0, 4]": 0.207,
+   "(4, 8]": 0.207,
+   "(8, 16]": 0.211,
+   "(16, 24]": 0.212,
+   "(24, 40]": 0.209
+  },
+  "AUC P(up) of last-known direction alone, step 1 / 40": [
+   0.686,
+   0.562
+  ]
+ },
+ "C_band_diagnostics": {
+  "realised up": {
+   "below p10": 0.001,
+   "above p90": 0.303,
+   "n": 8982
+  },
+  "realised down": {
+   "below p10": 0.149,
+   "above p90": 0.002,
+   "n": 17638
+  },
+  "spike high": {
+   "below p10": 0.0,
+   "above p90": 0.677,
+   "n": 3240
+  },
+  "spike low": {
+   "below p10": 0.37,
+   "above p90": 0.0,
+   "n": 3460
+  },
+  "no spike": {
+   "below p10": 0.068,
+   "above p90": 0.028,
+   "n": 20000
+  },
+  "by P(up) bin": {
+   "(0.0, 0.2]": {
+    "below p10": 0.084,
+    "above p90": 0.08
+   },
+   "(0.2, 0.4]": {
+    "below p10": 0.102,
+    "above p90": 0.091
+   },
+   "(0.4, 0.6]": {
+    "below p10": 0.101,
+    "above p90": 0.118
+   },
+   "(0.6, 0.8]": {
+    "below p10": 0.126,
+    "above p90": 0.154
+   },
+   "(0.8, 1.0]": {
+    "below p10": 0.11,
+    "above p90": 0.271
+   }
+  },
+  "by hour (local): above p90": {
+   "0": 0.073,
+   "1": 0.098,
+   "2": 0.114,
+   "3": 0.116,
+   "4": 0.088,
+   "5": 0.098,
+   "6": 0.212,
+   "7": 0.103,
+   "8": 0.02,
+   "9": 0.026,
+   "10": 0.086,
+   "11": 0.116,
+   "12": 0.1,
+   "13": 0.144,
+   "14": 0.124,
+   "15": 0.104,
+   "16": 0.104,
+   "17": 0.118,
+   "18": 0.119,
+   "19": 0.123,
+   "20": 0.152,
+   "21": 0.04,
+   "22": 0.092,
+   "23": 0.112
+  },
+  "by hour (local): below p10": {
+   "0": 0.122,
+   "1": 0.09,
+   "2": 0.086,
+   "3": 0.081,
+   "4": 0.087,
+   "5": 0.09,
+   "6": 0.042,
+   "7": 0.121,
+   "8": 0.199,
+   "9": 0.169,
+   "10": 0.054,
+   "11": 0.036,
+   "12": 0.074,
+   "13": 0.105,
+   "14": 0.083,
+   "15": 0.088,
+   "16": 0.078,
+   "17": 0.09,
+   "18": 0.089,
+   "19": 0.076,
+   "20": 0.103,
+   "21": 0.129,
+   "22": 0.136,
+   "23": 0.137
+  },
+  "exceedance above p90 (EUR) median / p90": [
+   28.1,
+   165.2
+  ]
+ },
+ "D_residual_structure": {
+  "rho(dir residual)": [
+   [
+    "L_spk_lo_n96",
+    0.211
+   ],
+   [
+    "L_spk_hi_n96",
+    0.126
+   ],
+   [
+    "F_spot_minus_last",
+    -0.111
+   ],
+   [
+    "F_spot_rel",
+    -0.11
+   ],
+   [
+    "L_spk_lo_n16",
+    0.11
+   ],
+   [
+    "L_up_share96",
+    0.106
+   ],
+   [
+    "N_se1_m4",
+    -0.105
+   ],
+   [
+    "hour",
+    -0.102
+   ]
+  ],
+  "rho(price residual)": [
+   [
+    "L_spk_lo_n96",
+    0.184
+   ],
+   [
+    "L_spk_hi_n96",
+    0.181
+   ],
+   [
+    "L_up_share96",
+    0.173
+   ],
+   [
+    "L_up_share32",
+    0.097
+   ],
+   [
+    "M_se1",
+    -0.089
+   ],
+   [
+    "F_spot_rel",
+    -0.084
+   ],
+   [
+    "L_afrr_up_prem",
+    0.08
+   ],
+   [
+    "L_imb",
+    0.08
+   ]
+  ],
+  "rho(|price residual|)": [
+   [
+    "F_spot",
+    0.612
+   ],
+   [
+    "F_spot_rel7d",
+    0.585
+   ],
+   [
+    "F_resload",
+    0.575
+   ],
+   [
+    "F_resload_share",
+    0.574
+   ],
+   [
+    "F_resload_z14",
+    0.566
+   ],
+   [
+    "F_resload_pct14",
+    0.561
+   ],
+   [
+    "F_wind_share",
+    -0.559
+   ],
+   [
+    "F_wind",
+    -0.553
+   ]
+  ],
+  "candidate signals not in the model": {
+   "origin_hour": {
+    "rho(dir residual)": 0.027,
+    "rho(price residual)": 0.026
+   },
+   "spot_day_rank": {
+    "rho(dir residual)": -0.156,
+    "rho(price residual)": -0.095
+   },
+   "spot_step_change": {
+    "rho(dir residual)": -0.022,
+    "rho(price residual)": -0.02
+   },
+   "qh": {
+    "rho(dir residual)": 0.017,
+    "rho(price residual)": 0.018
+   }
+  },
+  "direction residual by qh (mean)": {
+   "0": -0.003,
+   "1": 0.023,
+   "2": 0.011,
+   "3": 0.012
+  },
+  "direction residual by hour (mean)": {
+   "0": 0.024,
+   "1": 0.107,
+   "2": 0.158,
+   "3": 0.119,
+   "4": 0.04,
+   "5": 0.065,
+   "6": 0.055,
+   "7": 0.049,
+   "8": -0.166,
+   "9": -0.235,
+   "10": 0.073,
+   "11": 0.177,
+   "12": -0.026,
+   "13": 0.0,
+   "14": -0.032,
+   "15": -0.053,
+   "16": -0.015,
+   "17": 0.024,
+   "18": 0.074,
+   "19": 0.022,
+   "20": 0.014,
+   "21": -0.167,
+   "22": -0.103,
+   "23": 0.063
+  },
+  "price residual by hour (median)": {
+   "0": 1.3,
+   "1": 2.4,
+   "2": 2.6,
+   "3": 2.3,
+   "4": 1.3,
+   "5": 0.3,
+   "6": 2.0,
+   "7": 2.2,
+   "8": -4.5,
+   "9": -8.7,
+   "10": 1.1,
+   "11": 10.8,
+   "12": -1.7,
+   "13": -0.9,
+   "14": -2.1,
+   "15": -2.6,
+   "16": 1.1,
+   "17": 3.9,
+   "18": 8.0,
+   "19": 2.1,
+   "20": 1.4,
+   "21": -1.7,
+   "22": -2.6,
+   "23": 0.9
+  },
+  "corr of direction residual for same delivery: step 5 vs step 9 (one hour later origin)": 0.988,
+  "corr of direction residual for same delivery: step 5 vs step 37": 0.953,
+  "corr of direction residual, consecutive steps of one origin": 0.629
+ },
+ "E_claims_revisited": {
+  "down-branch median ~ a*spot + b  (model-implied kappa)": [
+   0.402,
+   -5.94
+  ],
+  "realised down: median imb/spot (spot>5)": 0.075,
+  "up-branch median premium: median, spearman with spot": [
+   28.4,
+   0.014
+  ],
+  "realised up premium median": 30.5,
+  "share of persistence (baseline) error on direction switches vs V6 error on switches": [
+   0.639,
+   0.432
+  ],
+  "P(spike low | spot<=30) predicted vs observed": [
+   0.0001,
+   0.0
+  ],
+  "P(spike low | spot>100) predicted vs observed": [
+   0.433,
+   0.361
+  ]
+ },
+ "F_version_progression_by_horizon": {
+  "V1": {
+   "MAE h1": 42.33,
+   "MAE h10": 43.43,
+   "dirBrier h1": 0.4011,
+   "dirBrier h10": 0.4356
+  },
+  "V2": {
+   "MAE h1": 41.64,
+   "MAE h10": 44.72,
+   "dirBrier h1": 0.4011,
+   "dirBrier h10": 0.4356
+  },
+  "V3": {
+   "MAE h1": 42.89,
+   "MAE h10": 44.64,
+   "dirBrier h1": 0.4124,
+   "dirBrier h10": 0.441
+  },
+  "V4": {
+   "MAE h1": 41.02,
+   "MAE h10": 44.42,
+   "dirBrier h1": 0.3966,
+   "dirBrier h10": 0.4332
+  },
+  "V5": {
+   "MAE h1": 41.02,
+   "MAE h10": 44.42,
+   "dirBrier h1": 0.3966,
+   "dirBrier h10": 0.4332
+  },
+  "V6": {
+   "MAE h1": 41.02,
+   "MAE h10": 44.42,
+   "dirBrier h1": 0.3966,
+   "dirBrier h10": 0.4332
+  }
+ },
+ "figures": [
+  "eda/figures/05_reliability_V6.png",
+  "eda/figures/05_error_anatomy_V6.png",
+  "eda/figures/05_residual_signal_V6.png"
+ ]
+}

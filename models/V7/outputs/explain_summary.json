@@ -1,0 +1,199 @@
+{
+ "version": "V7",
+ "model_family": "V6 + solar-relative time & spot day-shape features",
+ "n_features": 92,
+ "n_models": 25,
+ "p50_shap_top5_share": 0.291,
+ "p50_shap_top10": {
+  "F_spot_minus_daymin": 0.098,
+  "F_spot": 0.084,
+  "F_spot_minus_daymax": 0.04,
+  "F_resload": 0.035,
+  "F_solar": 0.034,
+  "weekend": 0.03,
+  "L_spk_lo_n96": 0.029,
+  "F_wind": 0.027,
+  "F_cons_fc": 0.026,
+  "F_spot_day_rank": 0.025
+ },
+ "p50_shap_group_share": {
+  "day_shape_v7": 0.241,
+  "da_fundamentals": 0.235,
+  "spot_at_delivery": 0.152,
+  "imbalance_history": 0.117,
+  "measured_balance": 0.071,
+  "spike_history": 0.057,
+  "calendar_horizon": 0.047,
+  "direction_history": 0.035,
+  "neighbours": 0.02,
+  "afrr": 0.015,
+  "mfrr_volumes_prices": 0.012
+ },
+ "p50_calendar_weekday_share": 0.0,
+ "top1_driver_stability_adjacent_steps": 0.77,
+ "incoherence_rates": {
+  "p_up>0.5 but p50<spot": 0.0616,
+  "p_down>0.5 but p50>spot": 0.0131,
+  "p_spike_high>0.5 but p90<spot+50": 0.0,
+  "p_spike_low>0.5 but p10>spot-50": 0.0,
+  "p_spike_high>p_up (spike needs up)": 0.0012,
+  "p_spike_low>p_down (spike needs down)": 0.0493
+ },
+ "incoherence_mean": 0.0209,
+ "component_top_features": {
+  "direction P(up)": {
+   "F_spot_minus_daymin": 0.109,
+   "F_solar": 0.043,
+   "weekend": 0.043,
+   "L_spk_lo_n96": 0.043,
+   "F_resload": 0.042,
+   "F_wind": 0.04,
+   "F_spot_minus_daymax": 0.037,
+   "F_spot_day_rank": 0.036
+  },
+  "up-branch median premium": {
+   "F_spot_rel7d": 0.102,
+   "F_spot_minus_daymax": 0.076,
+   "L_imb_max8": 0.07,
+   "F_wind": 0.05,
+   "L_spk_hi_n96": 0.032,
+   "F_resload_pct14": 0.029,
+   "F_cons_fc": 0.027,
+   "F_h_until_sunoff": 0.027
+  },
+  "down-branch median price": {
+   "F_spot": 0.345,
+   "F_spot_minus_daymin": 0.092,
+   "F_spot_rel7d": 0.075,
+   "F_spot_minus_daymax": 0.046,
+   "L_imb": 0.031,
+   "F_wind_z14": 0.023,
+   "F_resload_z14": 0.017,
+   "F_spot_ramp1h": 0.017
+  }
+ },
+ "attribution_note": "p50 attribution = first-order decomposition of the mixture centre (direction SHAP x branch gap + branch-median SHAP weighted by P)",
+ "structure_note": "outputs share one mixture distribution; spike probs bounded by direction probs",
+ "recalibration": {
+  "window": [
+   "2026-08-16 21:00:00+00:00",
+   "2026-09-06 21:00:00+00:00"
+  ],
+  "rows": 19940,
+  "cells": {
+   "1-8|w0": {
+    "n": 1340,
+    "width_edges_eur": [
+     54.7,
+     98.2
+    ],
+    "tau10": 0.0216,
+    "tau90": 0.9375,
+    "pit_median": 0.4668,
+    "raw_coverage_p10_p90": 0.6045
+   },
+   "1-8|w1": {
+    "n": 1340,
+    "width_edges_eur": [
+     54.7,
+     98.2
+    ],
+    "tau10": 0.0236,
+    "tau90": 0.9847,
+    "pit_median": 0.6518,
+    "raw_coverage_p10_p90": 0.603
+   },
+   "1-8|w2": {
+    "n": 1340,
+    "width_edges_eur": [
+     54.7,
+     98.2
+    ],
+    "tau10": 0.0482,
+    "tau90": 0.9717,
+    "pit_median": 0.5885,
+    "raw_coverage_p10_p90": 0.6791
+   },
+   "9-20|w0": {
+    "n": 2000,
+    "width_edges_eur": [
+     54.6,
+     99.9
+    ],
+    "tau10": 0.0213,
+    "tau90": 0.9467,
+    "pit_median": 0.5273,
+    "raw_coverage_p10_p90": 0.592
+   },
+   "9-20|w1": {
+    "n": 2000,
+    "width_edges_eur": [
+     54.6,
+     99.9
+    ],
+    "tau10": 0.0181,
+    "tau90": 0.9878,
+    "pit_median": 0.6215,
+    "raw_coverage_p10_p90": 0.569
+   },
+   "9-20|w2": {
+    "n": 2000,
+    "width_edges_eur": [
+     54.6,
+     99.9
+    ],
+    "tau10": 0.0399,
+    "tau90": 0.9689,
+    "pit_median": 0.5604,
+    "raw_coverage_p10_p90": 0.6805
+   },
+   "21-40|w0": {
+    "n": 3307,
+    "width_edges_eur": [
+     53.1,
+     101.4
+    ],
+    "tau10": 0.0292,
+    "tau90": 0.9664,
+    "pit_median": 0.5997,
+    "raw_coverage_p10_p90": 0.6048
+   },
+   "21-40|w1": {
+    "n": 3306,
+    "width_edges_eur": [
+     53.1,
+     101.4
+    ],
+    "tau10": 0.0243,
+    "tau90": 0.9909,
+    "pit_median": 0.6057,
+    "raw_coverage_p10_p90": 0.5451
+   },
+   "21-40|w2": {
+    "n": 3307,
+    "width_edges_eur": [
+     53.1,
+     101.4
+    ],
+    "tau10": 0.0299,
+    "tau90": 0.9614,
+    "pit_median": 0.549,
+    "raw_coverage_p10_p90": 0.6595
+   }
+  }
+ },
+ "side_metrics": {
+  "spike source submitted": "mixture",
+  "spike Brier, conditional-classifier route": 0.0948,
+  "spike Brier, mixture-CDF route": 0.0932,
+  "MAE if direction were known (oracle branch median)": 27.31,
+  "up-branch median MAE on up rows": 57.01,
+  "down-branch median MAE on down rows": 12.11,
+  "mean p_up vs observed up share": [
+   0.339,
+   0.336
+  ],
+  "DIAG idea 2: MAE with p50 read at tau50'=median(PIT) (not submitted)": 43.193,
+  "MAE submitted p50": 42.301
+ }
+}

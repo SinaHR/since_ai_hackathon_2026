@@ -1,0 +1,88 @@
+{
+ "version": "V3",
+ "model_family": "V2 mixture + normalised fundamentals (shares, trailing-14d z/percentiles)",
+ "n_features": 68,
+ "n_models": 25,
+ "p50_shap_top5_share": 0.35,
+ "p50_shap_top10": {
+  "F_spot": 0.182,
+  "wd": 0.057,
+  "F_solar_share": 0.039,
+  "F_resload": 0.036,
+  "F_spot_rel7d": 0.035,
+  "F_wind_share": 0.032,
+  "L_imb_max8": 0.032,
+  "L_imb": 0.029,
+  "F_spot_ramp_next1h": 0.026,
+  "F_spot_rel": 0.026
+ },
+ "p50_shap_group_share": {
+  "spot_at_delivery": 0.291,
+  "da_fundamentals": 0.284,
+  "imbalance_history": 0.129,
+  "calendar_horizon": 0.088,
+  "measured_balance": 0.085,
+  "spike_history": 0.053,
+  "direction_history": 0.028,
+  "afrr": 0.017,
+  "neighbours": 0.013,
+  "mfrr_volumes_prices": 0.011
+ },
+ "p50_calendar_weekday_share": 0.057,
+ "top1_driver_stability_adjacent_steps": 0.869,
+ "incoherence_rates": {
+  "p_up>0.5 but p50<spot": 0.0584,
+  "p_down>0.5 but p50>spot": 0.0074,
+  "p_spike_high>0.5 but p90<spot+50": 0.0,
+  "p_spike_low>0.5 but p10>spot-50": 0.0,
+  "p_spike_high>p_up (spike needs up)": 0.0,
+  "p_spike_low>p_down (spike needs down)": 0.049
+ },
+ "incoherence_mean": 0.0191,
+ "component_top_features": {
+  "direction P(up)": {
+   "F_spot": 0.08,
+   "wd": 0.053,
+   "F_spot_rel": 0.047,
+   "L_spk_lo_n96": 0.038,
+   "F_wind_share": 0.038,
+   "F_resload": 0.036,
+   "F_spot_rel7d": 0.036,
+   "F_solar_share": 0.034
+  },
+  "up-branch median premium": {
+   "F_spot_rel7d": 0.132,
+   "wd": 0.083,
+   "L_imb_max8": 0.071,
+   "F_wind_share": 0.062,
+   "F_solar_share": 0.05,
+   "F_spot_ramp_next1h": 0.043,
+   "F_spot_rel": 0.042,
+   "L_spk_hi_n96": 0.04
+  },
+  "down-branch median price": {
+   "F_spot": 0.45,
+   "F_spot_rel7d": 0.056,
+   "L_imb": 0.039,
+   "F_resload_z14": 0.032,
+   "F_wind_z14": 0.025,
+   "F_spot_rel": 0.02,
+   "wd": 0.02,
+   "L_prem_m96": 0.02
+  }
+ },
+ "attribution_note": "p50 attribution = first-order decomposition of the mixture centre (direction SHAP x branch gap + branch-median SHAP weighted by P)",
+ "structure_note": "outputs share one mixture distribution; spike probs bounded by direction probs",
+ "side_metrics": {
+  "spike source submitted": "mixture",
+  "spike Brier, conditional-classifier route": 0.1016,
+  "spike Brier, mixture-CDF route": 0.0985,
+  "MAE if direction were known (oracle branch median)": 27.11,
+  "up-branch median MAE on up rows": 56.77,
+  "down-branch median MAE on down rows": 11.93,
+  "mean p_up vs observed up share": [
+   0.32,
+   0.336
+  ]
+ }
+}

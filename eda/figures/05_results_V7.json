@@ -1,0 +1,478 @@
+{
+ "version": "V7",
+ "rows": 26700,
+ "check_MAE": 42.301,
+ "A_error_anatomy": {
+  "MAE V6 / baseline": [
+   42.3,
+   66.2
+  ],
+  "MAE | realised up / down": [
+   80.9,
+   22.7
+  ],
+  "share of V6 abs error from realised-up rows (share of rows)": [
+   0.644,
+   0.336
+  ],
+  "share of V6 abs error from spike rows (share of rows)": [
+   0.671,
+   0.251
+  ],
+  "share of V6 abs error from top-1% rows": 0.203,
+  "direction call correct (p_up>0.5 rule)": 0.691,
+  "MAE | call correct / wrong": [
+   27.4,
+   75.7
+  ],
+  "MAE | realised up & p_up<0.3 (surprise up)": 65.0,
+  "share of rows realised up with p_up<0.3": 0.097,
+  "share of V6 error from 'surprise up' rows": 0.149,
+  "days V6 worse than baseline": "2 of 28",
+  "share of V6 error on the worst 10% days": 0.258,
+  "spearman(daily MAE, daily spike share)": 0.915,
+  "spearman(daily skill, daily spike share)": -0.333,
+  "MAE by step bucket V6 / baseline": {
+   "(0, 4]": [
+    40.8,
+    51.7
+   ],
+   "(4, 8]": [
+    41.4,
+    57.1
+   ],
+   "(8, 16]": [
+    41.8,
+    63.5
+   ],
+   "(16, 24]": [
+    42.2,
+    67.5
+   ],
+   "(24, 40]": [
+    43.2,
+    72.9
+   ]
+  }
+ },
+ "B_probability_quality": {
+  "P(up)": {
+   "brier": 0.2028,
+   "reliability": 0.0043,
+   "resolution": 0.0244,
+   "uncertainty": 0.2232,
+   "AUC": 0.699,
+   "mean p vs observed": [
+    0.339,
+    0.336
+   ]
+  },
+  "P(spike high)": {
+   "brier": 0.1006,
+   "reliability": 0.0023,
+   "resolution": 0.0071,
+   "uncertainty": 0.1066,
+   "AUC": 0.729,
+   "mean p vs observed": [
+    0.086,
+    0.121
+   ]
+  },
+  "P(spike low)": {
+   "brier": 0.0857,
+   "reliability": 0.0039,
+   "resolution": 0.03,
+   "uncertainty": 0.1128,
+   "AUC": 0.893,
+   "mean p vs observed": [
+    0.122,
+    0.13
+   ]
+  },
+  "AUC P(up) by step bucket": {
+   "(0, 4]": 0.72,
+   "(4, 8]": 0.709,
+   "(8, 16]": 0.705,
+   "(16, 24]": 0.703,
+   "(24, 40]": 0.685
+  },
+  "std of P(up) by step bucket (sharpness)": {
+   "(0, 4]": 0.211,
+   "(4, 8]": 0.213,
+   "(8, 16]": 0.217,
+   "(16, 24]": 0.218,
+   "(24, 40]": 0.216
+  },
+  "AUC P(up) of last-known direction alone, step 1 / 40": [
+   0.686,
+   0.562
+  ]
+ },
+ "C_band_diagnostics": {
+  "realised up": {
+   "below p10": 0.001,
+   "above p90": 0.283,
+   "n": 8982
+  },
+  "realised down": {
+   "below p10": 0.137,
+   "above p90": 0.001,
+   "n": 17638
+  },
+  "spike high": {
+   "below p10": 0.0,
+   "above p90": 0.638,
+   "n": 3240
+  },
+  "spike low": {
+   "below p10": 0.344,
+   "above p90": 0.0,
+   "n": 3460
+  },
+  "no spike": {
+   "below p10": 0.062,
+   "above p90": 0.024,
+   "n": 20000
+  },
+  "by P(up) bin": {
+   "(0.0, 0.2]": {
+    "below p10": 0.088,
+    "above p90": 0.072
+   },
+   "(0.2, 0.4]": {
+    "below p10": 0.095,
+    "above p90": 0.072
+   },
+   "(0.4, 0.6]": {
+    "below p10": 0.079,
+    "above p90": 0.117
+   },
+   "(0.6, 0.8]": {
+    "below p10": 0.097,
+    "above p90": 0.15
+   },
+   "(0.8, 1.0]": {
+    "below p10": 0.16,
+    "above p90": 0.248
+   }
+  },
+  "by hour (local): above p90": {
+   "0": 0.076,
+   "1": 0.101,
+   "2": 0.108,
+   "3": 0.109,
+   "4": 0.063,
+   "5": 0.072,
+   "6": 0.185,
+   "7": 0.091,
+   "8": 0.013,
+   "9": 0.026,
+   "10": 0.088,
+   "11": 0.127,
+   "12": 0.103,
+   "13": 0.147,
+   "14": 0.108,
+   "15": 0.094,
+   "16": 0.082,
+   "17": 0.102,
+   "18": 0.115,
+   "19": 0.102,
+   "20": 0.142,
+   "21": 0.037,
+   "22": 0.097,
+   "23": 0.108
+  },
+  "by hour (local): below p10": {
+   "0": 0.136,
+   "1": 0.088,
+   "2": 0.071,
+   "3": 0.07,
+   "4": 0.073,
+   "5": 0.085,
+   "6": 0.035,
+   "7": 0.118,
+   "8": 0.177,
+   "9": 0.162,
+   "10": 0.054,
+   "11": 0.027,
+   "12": 0.053,
+   "13": 0.088,
+   "14": 0.087,
+   "15": 0.099,
+   "16": 0.09,
+   "17": 0.088,
+   "18": 0.086,
+   "19": 0.091,
+   "20": 0.101,
+   "21": 0.121,
+   "22": 0.092,
+   "23": 0.094
+  },
+  "exceedance above p90 (EUR) median / p90": [
+   26.1,
+   185.0
+  ]
+ },
+ "D_residual_structure": {
+  "rho(dir residual)": [
+   [
+    "F_spot_day_rank",
+    -0.211
+   ],
+   [
+    "L_spk_lo_n96",
+    0.183
+   ],
+   [
+    "F_spot_minus_daymean",
+    -0.179
+   ],
+   [
+    "F_spot_minus_daymax",
+    -0.172
+   ],
+   [
+    "L_spk_hi_n96",
+    0.14
+   ],
+   [
+    "F_spot_minus_last",
+    -0.14
+   ],
+   [
+    "L_up_share96",
+    0.134
+   ],
+   [
+    "F_solar_share",
+    -0.128
+   ]
+  ],
+  "rho(price residual)": [
+   [
+    "L_spk_hi_n96",
+    0.178
+   ],
+   [
+    "L_up_share96",
+    0.177
+   ],
+   [
+    "L_spk_lo_n96",
+    0.169
+   ],
+   [
+    "F_spot_day_rank",
+    -0.135
+   ],
+   [
+    "F_spot_minus_daymean",
+    -0.109
+   ],
+   [
+    "wd",
+    0.105
+   ],
+   [
+    "F_spot_minus_last",
+    -0.101
+   ],
+   [
+    "F_spot_minus_daymax",
+    -0.1
+   ]
+  ],
+  "rho(|price residual|)": [
+   [
+    "F_spot",
+    0.614
+   ],
+   [
+    "F_spot_minus_daymin",
+    0.592
+   ],
+   [
+    "F_spot_rel7d",
+    0.588
+   ],
+   [
+    "F_resload",
+    0.576
+   ],
+   [
+    "F_resload_share",
+    0.567
+   ],
+   [
+    "F_resload_z14",
+    0.565
+   ],
+   [
+    "F_resload_pct14",
+    0.561
+   ],
+   [
+    "F_wind_share",
+    -0.555
+   ]
+  ],
+  "candidate signals not in the model": {
+   "origin_hour": {
+    "rho(dir residual)": 0.059,
+    "rho(price residual)": 0.037
+   },
+   "spot_day_rank": {
+    "rho(dir residual)": -0.212,
+    "rho(price residual)": -0.135
+   },
+   "spot_step_change": {
+    "rho(dir residual)": -0.042,
+    "rho(price residual)": -0.034
+   },
+   "qh": {
+    "rho(dir residual)": 0.015,
+    "rho(price residual)": 0.016
+   }
+  },
+  "direction residual by qh (mean)": {
+   "0": -0.015,
+   "1": 0.009,
+   "2": -0.003,
+   "3": -0.003
+  },
+  "direction residual by hour (mean)": {
+   "0": 0.035,
+   "1": 0.104,
+   "2": 0.159,
+   "3": 0.132,
+   "4": 0.017,
+   "5": 0.037,
+   "6": 0.019,
+   "7": 0.035,
+   "8": -0.18,
+   "9": -0.243,
+   "10": 0.036,
+   "11": 0.157,
+   "12": -0.014,
+   "13": -0.007,
+   "14": -0.069,
+   "15": -0.096,
+   "16": -0.037,
+   "17": -0.013,
+   "18": 0.006,
+   "19": -0.034,
+   "20": -0.005,
+   "21": -0.144,
+   "22": -0.061,
+   "23": 0.109
+  },
+  "price residual by hour (median)": {
+   "0": 0.5,
+   "1": 2.1,
+   "2": 2.5,
+   "3": 2.1,
+   "4": 0.6,
+   "5": -0.6,
+   "6": 1.5,
+   "7": 2.2,
+   "8": -5.7,
+   "9": -8.7,
+   "10": -0.5,
+   "11": 8.2,
+   "12": -0.8,
+   "13": -1.0,
+   "14": -3.3,
+   "15": -4.8,
+   "16": -1.4,
+   "17": 1.7,
+   "18": 2.9,
+   "19": -0.2,
+   "20": 0.4,
+   "21": -1.2,
+   "22": -2.8,
+   "23": 1.4
+  },
+  "corr of direction residual for same delivery: step 5 vs step 9 (one hour later origin)": 0.991,
+  "corr of direction residual for same delivery: step 5 vs step 37": 0.969,
+  "corr of direction residual, consecutive steps of one origin": 0.617
+ },
+ "E_claims_revisited": {
+  "down-branch median ~ a*spot + b  (model-implied kappa)": [
+   0.401,
+   -5.21
+  ],
+  "realised down: median imb/spot (spot>5)": 0.075,
+  "up-branch median premium: median, spearman with spot": [
+   29.1,
+   0.074
+  ],
+  "realised up premium median": 30.5,
+  "share of persistence (baseline) error on direction switches vs V6 error on switches": [
+   0.639,
+   0.432
+  ],
+  "P(spike low | spot<=30) predicted vs observed": [
+   0.0003,
+   0.0
+  ],
+  "P(spike low | spot>100) predicted vs observed": [
+   0.403,
+   0.361
+  ]
+ },
+ "F_version_progression_by_horizon": {
+  "V1": {
+   "MAE h1": 42.33,
+   "MAE h10": 43.43,
+   "dirBrier h1": 0.4011,
+   "dirBrier h10": 0.4356
+  },
+  "V2": {
+   "MAE h1": 41.64,
+   "MAE h10": 44.72,
+   "dirBrier h1": 0.4011,
+   "dirBrier h10": 0.4356
+  },
+  "V3": {
+   "MAE h1": 42.89,
+   "MAE h10": 44.64,
+   "dirBrier h1": 0.4124,
+   "dirBrier h10": 0.441
+  },
+  "V4": {
+   "MAE h1": 41.02,
+   "MAE h10": 44.42,
+   "dirBrier h1": 0.3966,
+   "dirBrier h10": 0.4332
+  },
+  "V5": {
+   "MAE h1": 41.02,
+   "MAE h10": 44.42,
+   "dirBrier h1": 0.3966,
+   "dirBrier h10": 0.4332
+  },
+  "V6": {
+   "MAE h1": 41.02,
+   "MAE h10": 44.42,
+   "dirBrier h1": 0.3966,
+   "dirBrier h10": 0.4332
+  },
+  "V7": {
+   "MAE h1": 40.85,
+   "MAE h10": 43.79,
+   "dirBrier h1": 0.3942,
+   "dirBrier h10": 0.4239
+  },
+  "V8": {
+   "MAE h1": 41.05,
+   "MAE h10": 44.52,
+   "dirBrier h1": 0.4047,
+   "dirBrier h10": 0.4319
+  }
+ },
+ "figures": [
+  "eda/figures/05_reliability_V7.png",
+  "eda/figures/05_error_anatomy_V7.png",
+  "eda/figures/05_residual_signal_V7.png"
+ ]
+}

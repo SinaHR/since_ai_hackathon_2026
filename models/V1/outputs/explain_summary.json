@@ -1,0 +1,43 @@
+{
+ "version": "V1",
+ "model_family": "LightGBM, 6 independent global models (3 quantile + 3 binary)",
+ "n_features": 61,
+ "n_models": 6,
+ "p50_shap_top5_share": 0.537,
+ "p50_shap_top10": {
+  "F_spot": 0.324,
+  "F_resload": 0.071,
+  "L_imb": 0.052,
+  "F_solar": 0.045,
+  "wd": 0.045,
+  "L_imb_max8": 0.036,
+  "F_spot_minus_last": 0.032,
+  "F_wind_minus_now": 0.024,
+  "L_up_share96": 0.023,
+  "F_wind": 0.023
+ },
+ "p50_shap_group_share": {
+  "spot_at_delivery": 0.396,
+  "da_fundamentals": 0.214,
+  "imbalance_history": 0.141,
+  "measured_balance": 0.062,
+  "calendar_horizon": 0.061,
+  "spike_history": 0.048,
+  "direction_history": 0.039,
+  "mfrr_volumes_prices": 0.014,
+  "neighbours": 0.013,
+  "afrr": 0.012
+ },
+ "p50_calendar_weekday_share": 0.045,
+ "top1_driver_stability_adjacent_steps": 0.869,
+ "incoherence_rates": {
+  "p_up>0.5 but p50<spot": 0.1279,
+  "p_down>0.5 but p50>spot": 0.0928,
+  "p_spike_high>0.5 but p90<spot+50": 0.0004,
+  "p_spike_low>0.5 but p10>spot-50": 0.0004,
+  "p_spike_high>p_up (spike needs up)": 0.0108,
+  "p_spike_low>p_down (spike needs down)": 0.0453
+ },
+ "incoherence_mean": 0.0463,
+ "structure_note": "black-box trees; outputs are not constrained to be mutually consistent"
+}

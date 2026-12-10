@@ -1,0 +1,40 @@
+{
+ "version": "V10",
+ "status": "sensitivity variant (not submitted)",
+ "model_family": "equal-weight ensemble of V7 and V9 (lag 60); no new fit",
+ "n_features": 113,
+ "n_models": 50,
+ "explanation_note": "drivers = union of the two members' drivers (top_drivers column, semicolon-separated); the ensemble adds no new driver",
+ "members": {
+  "V7": {
+   "p50_shap_top10": {
+    "F_spot_minus_daymin": 0.098,
+    "F_spot": 0.084,
+    "F_spot_minus_daymax": 0.04,
+    "F_resload": 0.035,
+    "F_solar": 0.034,
+    "weekend": 0.03,
+    "L_spk_lo_n96": 0.029,
+    "F_wind": 0.027,
+    "F_cons_fc": 0.026,
+    "F_spot_day_rank": 0.025
+   },
+   "incoherence_mean": 0.0209
+  },
+  "V9": {
+   "p50_shap_top10": {
+    "F_spot": 0.108,
+    "F_spot_minus_daymin": 0.084,
+    "F_spot_minus_daymax": 0.036,
+    "R_nuc": 0.036,
+    "F_resload": 0.031,
+    "weekend": 0.028,
+    "L_spk_lo_n96": 0.026,
+    "F_solar": 0.025,
+    "L_imb_max8": 0.023,
+    "F_spot_day_rank": 0.023
+   },
+   "incoherence_mean": 0.0202
+  }
+ }
+}

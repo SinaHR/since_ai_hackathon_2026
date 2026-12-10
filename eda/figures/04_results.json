@@ -1,0 +1,507 @@
+{
+ "validation_performance_of_probes": {
+  "p50": {
+   "probe": 43.1761,
+   "baseline": 66.2,
+   "skill_vs_baseline": 0.348
+  },
+  "dir": {
+   "probe": 0.4193,
+   "baseline": 0.4509,
+   "skill_vs_baseline": 0.07
+  },
+  "spike_hi": {
+   "probe": 0.103,
+   "baseline": 0.1084,
+   "skill_vs_baseline": 0.05
+  },
+  "spike_lo": {
+   "probe": 0.0992,
+   "baseline": 0.1182,
+   "skill_vs_baseline": 0.16
+  }
+ },
+ "top_features_by_shap_share": {
+  "p50": {
+   "F_spot": 0.327,
+   "F_resload": 0.07,
+   "L_imb": 0.052,
+   "wd": 0.045,
+   "F_solar": 0.044,
+   "L_imb_max8": 0.036,
+   "F_spot_minus_last": 0.032,
+   "F_wind_minus_now": 0.024,
+   "F_wind": 0.022,
+   "L_up_share96": 0.022,
+   "F_cons_fc": 0.022,
+   "L_spk_lo_n96": 0.022
+  },
+  "dir": {
+   "F_spot": 0.088,
+   "F_resload": 0.068,
+   "wd": 0.052,
+   "F_solar": 0.052,
+   "F_wind_minus_now": 0.052,
+   "F_spot_rel": 0.051,
+   "L_spk_lo_n96": 0.044,
+   "F_wind": 0.039,
+   "F_cons_fc": 0.034,
+   "L_prem_m16": 0.033,
+   "L_up_share96": 0.028,
+   "hour": 0.025
+  },
+  "spike_hi": {
+   "F_wind": 0.085,
+   "wd": 0.073,
+   "L_imb_max8": 0.07,
+   "F_solar": 0.064,
+   "F_spot": 0.063,
+   "F_spot_ramp_next1h": 0.048,
+   "L_spk_hi_n96": 0.048,
+   "F_resload": 0.045,
+   "F_spot_ramp1h": 0.041,
+   "L_prem_m96": 0.036,
+   "L_spk_lo_n96": 0.034,
+   "L_imb": 0.032
+  },
+  "spike_lo": {
+   "F_spot": 0.391,
+   "L_spk_lo_n96": 0.051,
+   "F_spot_rel": 0.041,
+   "F_wind": 0.04,
+   "F_solar": 0.03,
+   "F_wind_ramp1h": 0.029,
+   "F_spot_ramp_next1h": 0.028,
+   "F_resload": 0.028,
+   "L_prem_m96": 0.026,
+   "F_resload_ramp1h": 0.025,
+   "F_cons_fc": 0.022,
+   "F_spot_ramp1h": 0.021
+  }
+ },
+ "grouped_permutation_delta(metric increase)": {
+  "p50": {
+   "spot_at_delivery": 16.1614,
+   "da_fundamentals": 2.4475,
+   "imbalance_history": 1.5995,
+   "spike_history": 0.7443,
+   "measured_balance": 0.2657,
+   "direction_history": 0.2184,
+   "afrr": 0.1131,
+   "mfrr_volumes_prices": 0.0647,
+   "calendar_horizon": 0.0527,
+   "neighbours": -0.0332
+  },
+  "dir": {
+   "da_fundamentals": 0.0354,
+   "spot_at_delivery": 0.0243,
+   "imbalance_history": 0.0087,
+   "direction_history": 0.0036,
+   "afrr": 0.0029,
+   "measured_balance": 0.0028,
+   "mfrr_volumes_prices": 0.0017,
+   "neighbours": -0.0006,
+   "calendar_horizon": -0.0014,
+   "spike_history": -0.0056
+  },
+  "spike_hi": {
+   "da_fundamentals": 0.006,
+   "imbalance_history": 0.0046,
+   "spot_at_delivery": 0.0042,
+   "calendar_horizon": 0.0024,
+   "spike_history": 0.0014,
+   "measured_balance": 0.001,
+   "afrr": 0.001,
+   "direction_history": 0.0008,
+   "mfrr_volumes_prices": 0.0003,
+   "neighbours": -0.0003
+  },
+  "spike_lo": {
+   "spot_at_delivery": 0.064,
+   "da_fundamentals": 0.0066,
+   "afrr": 0.0005,
+   "neighbours": 0.0003,
+   "measured_balance": 0.0003,
+   "direction_history": 0.0002,
+   "mfrr_volumes_prices": 0.0001,
+   "imbalance_history": -0.0,
+   "calendar_horizon": -0.0022,
+   "spike_history": -0.0023
+  }
+ },
+ "drop_group_retrain_delta(metric increase; <0 = group hurts)": {
+  "p50": {
+   "spot_at_delivery": 2.3632,
+   "da_fundamentals": 0.832,
+   "spike_history": 0.5736,
+   "afrr": 0.3515,
+   "neighbours": 0.2888,
+   "measured_balance": 0.2674,
+   "calendar_horizon": 0.0903,
+   "direction_history": 0.0777,
+   "mfrr_volumes_prices": 0.0276,
+   "imbalance_history": -0.0061
+  },
+  "dir": {
+   "direction_history": 0.0094,
+   "calendar_horizon": 0.0055,
+   "da_fundamentals": 0.0052,
+   "spot_at_delivery": 0.0051,
+   "imbalance_history": 0.0043,
+   "neighbours": 0.0035,
+   "measured_balance": 0.0034,
+   "afrr": 0.0027,
+   "mfrr_volumes_prices": -0.0001,
+   "spike_history": -0.0034
+  },
+  "spike_hi": {
+   "da_fundamentals": 0.0019,
+   "direction_history": 0.0013,
+   "afrr": 0.0012,
+   "imbalance_history": 0.001,
+   "spike_history": 0.0007,
+   "calendar_horizon": 0.0007,
+   "neighbours": 0.0005,
+   "spot_at_delivery": 0.0004,
+   "measured_balance": 0.0003,
+   "mfrr_volumes_prices": -0.0004
+  },
+  "spike_lo": {
+   "spot_at_delivery": 0.0152,
+   "neighbours": 0.003,
+   "afrr": 0.0028,
+   "da_fundamentals": 0.0022,
+   "direction_history": 0.0018,
+   "mfrr_volumes_prices": 0.0017,
+   "measured_balance": 0.0014,
+   "imbalance_history": 0.0005,
+   "calendar_horizon": -0.0008,
+   "spike_history": -0.0009
+  }
+ },
+ "single_feature_permutation_delta": {
+  "p50": {
+   "F_spot": 14.0655,
+   "F_resload": 2.0426,
+   "L_imb": 0.7095,
+   "L_imb_max8": 0.5813,
+   "L_spk_lo_n96": 0.5605,
+   "F_spot_minus_last": 0.4255,
+   "F_solar": 0.2659,
+   "F_cons_fc": 0.2547,
+   "F_spot_ramp_next1h": 0.2495,
+   "F_wind_minus_now": 0.2137,
+   "L_up_share96": 0.1346,
+   "wd": 0.1126,
+   "F_resload_ramp1h": 0.1039,
+   "F_wind": 0.0121,
+   "L_prem_m96": -0.2306
+  },
+  "dir": {
+   "F_spot": 0.0136,
+   "F_resload": 0.0133,
+   "F_solar": 0.0101,
+   "F_cons_fc": 0.0044,
+   "F_wind_minus_now": 0.0019,
+   "L_up_share96": 0.0015,
+   "F_spot_ramp_next1h": 0.0014,
+   "F_resload_ramp1h": 0.0011,
+   "hour": -0.0002,
+   "F_spot_rel": -0.0002,
+   "F_wind": -0.0005,
+   "L_prem_m16": -0.0009,
+   "L_spk_lo_n96": -0.0023,
+   "wd": -0.0026,
+   "L_spk_hi_n96": -0.0029
+  },
+  "spike_hi": {
+   "F_resload": 0.0035,
+   "L_imb_max8": 0.0024,
+   "wd": 0.0024,
+   "F_solar": 0.0019,
+   "F_spot_ramp_next1h": 0.0018,
+   "L_spk_hi_n96": 0.0013,
+   "L_imb": 0.0011,
+   "L_afrr_up_prem": 0.001,
+   "F_spot_ramp1h": 0.0009,
+   "F_wind": 0.0007,
+   "F_cons_fc": 0.0006,
+   "F_spot_rel": 0.0005,
+   "L_prem_m96": 0.0002,
+   "L_spk_lo_n96": -0.0002,
+   "F_spot": -0.0002
+  },
+  "spike_lo": {
+   "F_spot": 0.0362,
+   "F_resload": 0.0015,
+   "F_solar": 0.001,
+   "F_resload_ramp1h": 0.0005,
+   "F_spot_rel": 0.0004,
+   "L_spk_lo_n16": 0.0003,
+   "L_spk_lo_n96": 0.0003,
+   "F_spot_minus_last": 0.0002,
+   "F_spot_ramp1h": -0.0001,
+   "F_wind_ramp1h": -0.0006,
+   "L_prem_m96": -0.0006,
+   "F_spot_ramp_next1h": -0.0007,
+   "F_wind": -0.0008,
+   "wd": -0.0019,
+   "F_cons_fc": -0.0021
+  }
+ },
+ "shap_group_share_by_step": {
+  "p50": {
+   "(0, 4]": {
+    "imbalance_history": 0.154,
+    "direction_history": 0.037,
+    "mfrr_volumes_prices": 0.015,
+    "afrr": 0.013,
+    "spike_history": 0.049,
+    "measured_balance": 0.063,
+    "neighbours": 0.014,
+    "spot_at_delivery": 0.392,
+    "da_fundamentals": 0.196,
+    "calendar_horizon": 0.065
+   },
+   "(16, 24]": {
+    "imbalance_history": 0.138,
+    "direction_history": 0.038,
+    "mfrr_volumes_prices": 0.014,
+    "afrr": 0.012,
+    "spike_history": 0.049,
+    "measured_balance": 0.061,
+    "neighbours": 0.013,
+    "spot_at_delivery": 0.399,
+    "da_fundamentals": 0.213,
+    "calendar_horizon": 0.062
+   },
+   "(24, 40]": {
+    "imbalance_history": 0.136,
+    "direction_history": 0.038,
+    "mfrr_volumes_prices": 0.014,
+    "afrr": 0.011,
+    "spike_history": 0.047,
+    "measured_balance": 0.062,
+    "neighbours": 0.013,
+    "spot_at_delivery": 0.398,
+    "da_fundamentals": 0.219,
+    "calendar_horizon": 0.061
+   },
+   "(4, 8]": {
+    "imbalance_history": 0.146,
+    "direction_history": 0.04,
+    "mfrr_volumes_prices": 0.014,
+    "afrr": 0.012,
+    "spike_history": 0.048,
+    "measured_balance": 0.062,
+    "neighbours": 0.014,
+    "spot_at_delivery": 0.407,
+    "da_fundamentals": 0.198,
+    "calendar_horizon": 0.058
+   },
+   "(8, 16]": {
+    "imbalance_history": 0.14,
+    "direction_history": 0.038,
+    "mfrr_volumes_prices": 0.014,
+    "afrr": 0.012,
+    "spike_history": 0.049,
+    "measured_balance": 0.062,
+    "neighbours": 0.013,
+    "spot_at_delivery": 0.399,
+    "da_fundamentals": 0.211,
+    "calendar_horizon": 0.061
+   }
+  },
+  "dir": {
+   "(0, 4]": {
+    "imbalance_history": 0.145,
+    "direction_history": 0.039,
+    "mfrr_volumes_prices": 0.032,
+    "afrr": 0.023,
+    "spike_history": 0.082,
+    "measured_balance": 0.095,
+    "neighbours": 0.028,
+    "spot_at_delivery": 0.195,
+    "da_fundamentals": 0.257,
+    "calendar_horizon": 0.105
+   },
+   "(16, 24]": {
+    "imbalance_history": 0.128,
+    "direction_history": 0.04,
+    "mfrr_volumes_prices": 0.027,
+    "afrr": 0.02,
+    "spike_history": 0.078,
+    "measured_balance": 0.097,
+    "neighbours": 0.027,
+    "spot_at_delivery": 0.185,
+    "da_fundamentals": 0.297,
+    "calendar_horizon": 0.101
+   },
+   "(24, 40]": {
+    "imbalance_history": 0.124,
+    "direction_history": 0.04,
+    "mfrr_volumes_prices": 0.026,
+    "afrr": 0.019,
+    "spike_history": 0.079,
+    "measured_balance": 0.096,
+    "neighbours": 0.028,
+    "spot_at_delivery": 0.183,
+    "da_fundamentals": 0.308,
+    "calendar_horizon": 0.098
+   },
+   "(4, 8]": {
+    "imbalance_history": 0.141,
+    "direction_history": 0.041,
+    "mfrr_volumes_prices": 0.029,
+    "afrr": 0.022,
+    "spike_history": 0.081,
+    "measured_balance": 0.095,
+    "neighbours": 0.029,
+    "spot_at_delivery": 0.194,
+    "da_fundamentals": 0.267,
+    "calendar_horizon": 0.102
+   },
+   "(8, 16]": {
+    "imbalance_history": 0.132,
+    "direction_history": 0.04,
+    "mfrr_volumes_prices": 0.028,
+    "afrr": 0.021,
+    "spike_history": 0.078,
+    "measured_balance": 0.096,
+    "neighbours": 0.028,
+    "spot_at_delivery": 0.188,
+    "da_fundamentals": 0.288,
+    "calendar_horizon": 0.102
+   }
+  },
+  "spike_hi": {
+   "(0, 4]": {
+    "imbalance_history": 0.179,
+    "direction_history": 0.023,
+    "mfrr_volumes_prices": 0.015,
+    "afrr": 0.031,
+    "spike_history": 0.087,
+    "measured_balance": 0.07,
+    "neighbours": 0.019,
+    "spot_at_delivery": 0.192,
+    "da_fundamentals": 0.269,
+    "calendar_horizon": 0.115
+   },
+   "(16, 24]": {
+    "imbalance_history": 0.173,
+    "direction_history": 0.024,
+    "mfrr_volumes_prices": 0.013,
+    "afrr": 0.028,
+    "spike_history": 0.087,
+    "measured_balance": 0.07,
+    "neighbours": 0.02,
+    "spot_at_delivery": 0.196,
+    "da_fundamentals": 0.275,
+    "calendar_horizon": 0.115
+   },
+   "(24, 40]": {
+    "imbalance_history": 0.172,
+    "direction_history": 0.024,
+    "mfrr_volumes_prices": 0.012,
+    "afrr": 0.028,
+    "spike_history": 0.086,
+    "measured_balance": 0.068,
+    "neighbours": 0.019,
+    "spot_at_delivery": 0.199,
+    "da_fundamentals": 0.277,
+    "calendar_horizon": 0.113
+   },
+   "(4, 8]": {
+    "imbalance_history": 0.181,
+    "direction_history": 0.025,
+    "mfrr_volumes_prices": 0.014,
+    "afrr": 0.031,
+    "spike_history": 0.086,
+    "measured_balance": 0.07,
+    "neighbours": 0.02,
+    "spot_at_delivery": 0.197,
+    "da_fundamentals": 0.265,
+    "calendar_horizon": 0.112
+   },
+   "(8, 16]": {
+    "imbalance_history": 0.173,
+    "direction_history": 0.024,
+    "mfrr_volumes_prices": 0.013,
+    "afrr": 0.03,
+    "spike_history": 0.086,
+    "measured_balance": 0.069,
+    "neighbours": 0.02,
+    "spot_at_delivery": 0.197,
+    "da_fundamentals": 0.275,
+    "calendar_horizon": 0.115
+   }
+  },
+  "spike_lo": {
+   "(0, 4]": {
+    "imbalance_history": 0.06,
+    "direction_history": 0.028,
+    "mfrr_volumes_prices": 0.019,
+    "afrr": 0.013,
+    "spike_history": 0.092,
+    "measured_balance": 0.047,
+    "neighbours": 0.016,
+    "spot_at_delivery": 0.498,
+    "da_fundamentals": 0.181,
+    "calendar_horizon": 0.046
+   },
+   "(16, 24]": {
+    "imbalance_history": 0.061,
+    "direction_history": 0.028,
+    "mfrr_volumes_prices": 0.019,
+    "afrr": 0.011,
+    "spike_history": 0.091,
+    "measured_balance": 0.046,
+    "neighbours": 0.016,
+    "spot_at_delivery": 0.496,
+    "da_fundamentals": 0.185,
+    "calendar_horizon": 0.047
+   },
+   "(24, 40]": {
+    "imbalance_history": 0.06,
+    "direction_history": 0.027,
+    "mfrr_volumes_prices": 0.019,
+    "afrr": 0.01,
+    "spike_history": 0.089,
+    "measured_balance": 0.047,
+    "neighbours": 0.016,
+    "spot_at_delivery": 0.499,
+    "da_fundamentals": 0.185,
+    "calendar_horizon": 0.047
+   },
+   "(4, 8]": {
+    "imbalance_history": 0.063,
+    "direction_history": 0.027,
+    "mfrr_volumes_prices": 0.02,
+    "afrr": 0.012,
+    "spike_history": 0.092,
+    "measured_balance": 0.046,
+    "neighbours": 0.016,
+    "spot_at_delivery": 0.505,
+    "da_fundamentals": 0.175,
+    "calendar_horizon": 0.045
+   },
+   "(8, 16]": {
+    "imbalance_history": 0.06,
+    "direction_history": 0.028,
+    "mfrr_volumes_prices": 0.019,
+    "afrr": 0.011,
+    "spike_history": 0.091,
+    "measured_balance": 0.046,
+    "neighbours": 0.016,
+    "spot_at_delivery": 0.5,
+    "da_fundamentals": 0.183,
+    "calendar_horizon": 0.046
+   }
+  }
+ },
+ "figures": [
+  "eda/figures/04_shap_top_features.png",
+  "eda/figures/04_group_importance.png",
+  "eda/figures/04_shap_by_step.png"
+ ]
+}

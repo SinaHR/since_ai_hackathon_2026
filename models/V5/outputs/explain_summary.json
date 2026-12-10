@@ -1,0 +1,115 @@
+{
+ "version": "V5",
+ "model_family": "V4 mixture + PIT recalibration of p10/p90 levels (per step bucket)",
+ "n_features": 84,
+ "n_models": 25,
+ "p50_shap_top5_share": 0.319,
+ "p50_shap_top10": {
+  "F_spot": 0.167,
+  "F_resload": 0.043,
+  "F_solar": 0.041,
+  "L_spk_lo_n96": 0.035,
+  "F_wind_minus_now": 0.032,
+  "L_imb_max8": 0.031,
+  "F_wind": 0.029,
+  "weekend": 0.028,
+  "L_imb": 0.027,
+  "F_cons_fc": 0.026
+ },
+ "p50_shap_group_share": {
+  "da_fundamentals": 0.275,
+  "spot_at_delivery": 0.263,
+  "imbalance_history": 0.13,
+  "measured_balance": 0.094,
+  "spike_history": 0.069,
+  "calendar_horizon": 0.064,
+  "direction_history": 0.041,
+  "neighbours": 0.026,
+  "afrr": 0.019,
+  "mfrr_volumes_prices": 0.019
+ },
+ "p50_calendar_weekday_share": 0.0,
+ "top1_driver_stability_adjacent_steps": 0.846,
+ "incoherence_rates": {
+  "p_up>0.5 but p50<spot": 0.0516,
+  "p_down>0.5 but p50>spot": 0.0078,
+  "p_spike_high>0.5 but p90<spot+50": 0.0,
+  "p_spike_low>0.5 but p10>spot-50": 0.0,
+  "p_spike_high>p_up (spike needs up)": 0.0,
+  "p_spike_low>p_down (spike needs down)": 0.0395
+ },
+ "incoherence_mean": 0.0165,
+ "component_top_features": {
+  "direction P(up)": {
+   "F_spot": 0.08,
+   "L_spk_lo_n96": 0.056,
+   "F_resload": 0.056,
+   "F_wind_minus_now": 0.053,
+   "F_spot_rel": 0.051,
+   "F_solar": 0.047,
+   "F_wind": 0.042,
+   "F_cons_fc": 0.035
+  },
+  "up-branch median premium": {
+   "F_spot_rel7d": 0.132,
+   "L_imb_max8": 0.074,
+   "F_wind": 0.053,
+   "F_spot_rel": 0.044,
+   "F_spot_ramp_next1h": 0.037,
+   "F_resload": 0.037,
+   "weekend": 0.034,
+   "L_spk_hi_n96": 0.031
+  },
+  "down-branch median price": {
+   "F_spot": 0.429,
+   "F_spot_rel7d": 0.074,
+   "L_imb": 0.037,
+   "F_resload_z14": 0.026,
+   "F_wind_z14": 0.02,
+   "L_prem_m96": 0.019,
+   "F_wind_pct14": 0.018,
+   "F_spot_rel": 0.018
+  }
+ },
+ "attribution_note": "p50 attribution = first-order decomposition of the mixture centre (direction SHAP x branch gap + branch-median SHAP weighted by P)",
+ "structure_note": "outputs share one mixture distribution; spike probs bounded by direction probs",
+ "recalibration": {
+  "window": [
+   "2026-08-16 21:00:00+00:00",
+   "2026-09-06 21:00:00+00:00"
+  ],
+  "rows": 19940,
+  "buckets": {
+   "1-8": {
+    "tau10": 0.0356,
+    "tau90": 0.9655,
+    "pit_median": 0.5629,
+    "raw_coverage_p10_p90": 0.6468
+   },
+   "9-20": {
+    "tau10": 0.031,
+    "tau90": 0.9713,
+    "pit_median": 0.5582,
+    "raw_coverage_p10_p90": 0.6265
+   },
+   "21-40": {
+    "tau10": 0.0325,
+    "tau90": 0.9767,
+    "pit_median": 0.566,
+    "raw_coverage_p10_p90": 0.6049
+   }
+  }
+ },
+ "side_metrics": {
+  "spike source submitted": "mixture",
+  "spike Brier, conditional-classifier route": 0.0987,
+  "spike Brier, mixture-CDF route": 0.0949,
+  "MAE if direction were known (oracle branch median)": 27.13,
+  "up-branch median MAE on up rows": 56.8,
+  "down-branch median MAE on down rows": 11.95,
+  "mean p_up vs observed up share": [
+   0.324,
+   0.336
+  ]
+ }
+}

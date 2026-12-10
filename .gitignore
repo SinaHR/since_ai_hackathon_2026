@@ -1,0 +1,14 @@
+# Licensed / event-only data must never be committed
+data/
+*.parquet
+eda/cache/
+models/*/data/
+# per-row forecasts and logs are not published
+models/*/outputs*/*.csv
+!models/*/outputs*/score_val/*.csv
+*.log
+# secrets and local environment
+.secrets/
+*.env
+.venv/
+__pycache__/
