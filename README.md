@@ -1,4 +1,4 @@
-# Forecasting the Finnish imbalance price: 10 hours ahead, probabilistic and explainable
+# Forecasting the Finnish imbalance electricity price: 10 hours ahead, probabilistic and explainable
 
 **Team AtlantiX:** Eric Vidal Hernandez Quintana · Uribel Grisales · Sina Hamedani Raja
 
